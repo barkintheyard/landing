@@ -296,23 +296,3 @@ body::after {
   justify-self: end;
   display: block;
 }
-
-
-.site-footer nav {
-  grid-column: 5 / 12;
-  grid-row: 1;
-}
-
-.site-footer nav .nav-link {
-  opacity: var(--bita-dim);
-  font-weight: var(--bita-dim-weight);
-  font-size: var(--bita-footer-size);
-  line-height: var(--bita-footer-leading);
-}
-
-@media (max-width: 767.98px) {
-  .site-footer nav {
-    grid-column: 1 / 13;
-    grid-row: 2;
-  }
-}
