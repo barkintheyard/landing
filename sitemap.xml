@@ -1,10 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.barkintheyard.com/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.barkintheyard.com/media/og-image-1200x630.06180f6241.png</image:loc>
+      <image:title>Bark in the Yard — landing page with manifesto typography</image:title>
+      <image:caption>Bark in the Yard is an international art collective working across contemporary visual art, urban culture, critical practice and collective action.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barkintheyard.com/media/og-image-square-1200x1200.281293e747.png</image:loc>
+      <image:title>Bark in the Yard — white smiley on a dark square</image:title>
+      <image:caption>The Bark in the Yard smiley mark, the collective's logo.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barkintheyard.com/media/profile-1080x1080-dark.bc24074749.png</image:loc>
+      <image:title>Bark in the Yard — profile image, dark</image:title>
+      <image:caption>Bark in the Yard smiley avatar on dark background, for social profiles.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barkintheyard.com/media/profile-1080x1080-light.5742e514cdf.png</image:loc>
+      <image:title>Bark in the Yard — profile image, light</image:title>
+      <image:caption>Bark in the Yard smiley avatar on light background, for social profiles.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barkintheyard.com/media/desktop-1440%C3%97900px.ebfd24e0ce.png</image:loc>
+      <image:title>Bark in the Yard — website on desktop, 1440×900</image:title>
+      <image:caption>Screenshot of barkintheyard.com on a desktop viewport.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barkintheyard.com/media/tablet-768%C3%971024px.ce4e0fd690.png</image:loc>
+      <image:title>Bark in the Yard — website on tablet, 768×1024</image:title>
+      <image:caption>Screenshot of barkintheyard.com on a tablet viewport.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barkintheyard.com/media/mobile-390%C3%97844px.b303410273.png</image:loc>
+      <image:title>Bark in the Yard — website on mobile, 390×844</image:title>
+      <image:caption>Screenshot of barkintheyard.com on a mobile viewport.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.barkintheyard.com/index.md</loc>
